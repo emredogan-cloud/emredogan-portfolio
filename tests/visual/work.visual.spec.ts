@@ -19,7 +19,7 @@ test.describe('work', () => {
 
     test(`case study — ${label}`, async ({ page }) => {
       await page.setViewportSize({ width, height });
-      await prepareForSnapshot(page, '/work/pawdoc');
+      await prepareForSnapshot(page, '/work/ehliyet-akademi');
       await hideFixedOverlays(page);
       await expect(page.locator('#case-study')).toHaveScreenshot(`case-study-${label}.png`);
     });

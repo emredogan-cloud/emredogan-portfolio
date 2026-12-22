@@ -77,7 +77,7 @@ test.describe('experience timeline', () => {
     await page.goto('/about');
     const list = page.locator('[aria-label="Experience timeline"]');
     await expect(list).toHaveCount(1);
-    await expect(list.locator('> li')).toHaveCount(6);
+    await expect(list.locator('> li')).toHaveCount(5);
   });
 
   test('every entry states something checkable', async ({ page }) => {

@@ -56,15 +56,15 @@ branch checked out, so the figure counted unmerged work and moved whenever a
 branch advanced. Recounted on the default branch — the number anyone cloning
 the repositories reproduces — it is **1,068**:
 
-| Repository          | Default-branch commits |
-| ------------------- | ---------------------- |
-| FormAI              | 604                    |
-| Ehliyet Akademi     | 238                    |
-| PawDoc              | 109                    |
-| FormAI Web          | 56                     |
-| Evolutionary Tycoon | 43                     |
-| Lumina              | 18                     |
-| **Total**           | **1,068**              |
+| Repository            | Default-branch commits |
+| --------------------- | ---------------------- |
+| FormAI                | 604                    |
+| Ehliyet Akademi       | 238                    |
+| Since-retired project | 109                    |
+| FormAI Web            | 56                     |
+| Evolutionary Tycoon   | 43                     |
+| Lumina                | 18                     |
+| **Total**             | **1,068**              |
 
 The stated method now names the default branch, the third statistic was
 relabelled `live or released` to match what it counts, and two of the three

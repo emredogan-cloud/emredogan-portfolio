@@ -1,7 +1,7 @@
 import type { Project } from './schema';
 
 /**
- * The eight projects.
+ * The seven projects.
  *
  * Reconstructed from the source repositories themselves — manifests, module
  * graphs, `git rev-list`, architecture documents and live HTTP checks — not
@@ -20,77 +20,11 @@ import type { Project } from './schema';
  *  - **No technology appears in a `stack` unless it is in that project's
  *    manifest or infrastructure code.** Nothing is borrowed between projects.
  *  - **Covers are real captures or nothing.** Three are screenshots of the live
- *    sites, two are screenshots of the shipped apps, and three are `null`
+ *    sites, one is a screenshot of an app build, and three are `null`
  *    because no capture is possible — those render a generated mark, not a
  *    stand-in photograph.
  */
 const raw = [
-  // ───────────────────────────────────────────────────────────────────────────
-  {
-    slug: 'pawdoc',
-    name: 'PawDoc',
-    tagline: 'AI pet-health triage where the safety rail runs before the model does.',
-    hook: 'The emergency keyword list is written three times — in Dart, Python and TypeScript — and a test fails the build if the three ever disagree.',
-    summary:
-      'An owner describes a symptom, or photographs it, and PawDoc returns a triage decision: get help now, call today, or watch and re-check. A false negative is the worst thing this product can do, so the architecture treats the language model as the least trustworthy component in the system and constrains it accordingly.',
-    role: 'Founder · sole engineer',
-    year: '2026',
-    status: 'released',
-    statusNote:
-      'Google Play production release build 1.0.0+8, approved 15 August 2026. The public store listing had not resolved when this page was written, so it is not linked.',
-    stack: [
-      'Flutter',
-      'Dart',
-      'Riverpod',
-      'Python',
-      'FastAPI',
-      'Supabase',
-      'PostgreSQL',
-      'Deno',
-      'Claude',
-      'Gemini',
-      'Cloudflare R2',
-      'Sentry',
-      'PostHog',
-    ],
-    beats: {
-      problem:
-        'Owners cannot tell an emergency from a nuisance, and the internet answers both the same way. Telling someone their animal is fine when it is not is unrecoverable — so the design question is not "how good is the model" but "what happens when the model is wrong".',
-      architecture:
-        'A Flutter client, a Python FastAPI analysis service, Supabase Postgres with row-level security on every user table, roughly thirteen Deno edge functions, and Cloudflare R2 for image and video objects. Analysis tiers from Gemini up to Claude depending on what the request needs.',
-      innovation:
-        'A hardcoded emergency-keyword override executes before any model call, and is mirrored client-side so it still works on an offline cold start. The keyword lists live in three languages — safety.py, emergency_keywords.mjs, emergency_keywords.dart — and a parity test fails the build if they drift apart.',
-      outcome:
-        'Structured JSON output only, temperature 0.1, a confidence floor below which the answer becomes "not enough information", and an action ladder with no "do nothing" rung. The model never names a condition and never says "normal".',
-    },
-    highlights: [
-      'The emergency override runs before the model, not after it — and is mirrored on-device so it survives an offline cold start.',
-      'The AnalysisResult contract is frozen across Dart, Python and TypeScript; all three change together or not at all.',
-      'Row-level security on every user table with both USING and WITH CHECK, verified by a scripted test against a real database.',
-      'Disclaimers are injected server-side. The client only gates on the flag, so it cannot render a result without one.',
-      'A safety-critical defect found during device QA — Emergency unreachable on an offline cold start — was fixed and regression-tested rather than noted.',
-    ],
-    metrics: [
-      { value: '118', label: 'commits' },
-      { value: '3', label: 'languages kept in parity' },
-      { value: '0.1', label: 'model temperature' },
-      { value: '13', label: 'edge functions' },
-    ],
-    links: [
-      { label: 'Repository', href: 'https://github.com/emredogan-cloud/PawDoc', kind: 'repo' },
-    ],
-    cover: {
-      src: '/work/pawdoc.jpg',
-      alt: 'PawDoc showing a high-risk triage result: an emergency banner, a risk level, a ranked list of actions, and a veterinary disclaimer.',
-      width: 1600,
-      height: 1000,
-      capture: 'real',
-    },
-    accent: 'rose',
-    featured: true,
-    order: 1,
-  },
-
   // ───────────────────────────────────────────────────────────────────────────
   {
     slug: 'ehliyet-akademi',
@@ -156,7 +90,7 @@ const raw = [
     },
     accent: 'emerald',
     featured: true,
-    order: 2,
+    order: 1,
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -223,7 +157,7 @@ const raw = [
     },
     accent: 'violet',
     featured: true,
-    order: 3,
+    order: 2,
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -285,7 +219,7 @@ const raw = [
     },
     accent: 'amber',
     featured: true,
-    order: 4,
+    order: 3,
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -347,8 +281,8 @@ const raw = [
       capture: 'real',
     },
     accent: 'violet',
-    featured: false,
-    order: 5,
+    featured: true,
+    order: 4,
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -403,7 +337,7 @@ const raw = [
     cover: null,
     accent: 'cyan',
     featured: false,
-    order: 6,
+    order: 5,
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -446,7 +380,7 @@ const raw = [
     cover: null,
     accent: 'blue',
     featured: false,
-    order: 7,
+    order: 6,
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -494,7 +428,7 @@ const raw = [
     cover: null,
     accent: 'amber',
     featured: false,
-    order: 8,
+    order: 7,
   },
 ] as const satisfies readonly Project[];
 

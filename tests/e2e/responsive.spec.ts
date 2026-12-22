@@ -9,7 +9,7 @@ import { devices, expect, test } from '@playwright/test';
  * spot-checking the home page at 390 px finds none of them.
  */
 const WIDTHS = [320, 360, 390, 414, 480, 768, 1024, 1280, 1440, 1920, 2560] as const;
-const PAGES = ['/', '/about', '/work', '/work/pawdoc'] as const;
+const PAGES = ['/', '/about', '/work', '/work/ehliyet-akademi'] as const;
 
 test.describe('no horizontal overflow', () => {
   for (const width of WIDTHS) {

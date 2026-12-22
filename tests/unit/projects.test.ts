@@ -15,9 +15,9 @@ describe('project content', () => {
     }
   });
 
-  it('holds the eight projects the site claims', () => {
-    expect(projects).toHaveLength(8);
-    expect(projectSlugs).toHaveLength(8);
+  it('holds the seven projects the site claims', () => {
+    expect(projects).toHaveLength(7);
+    expect(projectSlugs).toHaveLength(7);
   });
 
   it('slugs are unique and URL-safe ASCII', () => {
@@ -39,15 +39,15 @@ describe('project content', () => {
   it('features exactly four projects', () => {
     expect(featuredProjects).toHaveLength(4);
     expect(featuredProjects.map((project) => project.slug)).toEqual([
-      'pawdoc',
       'ehliyet-akademi',
       'formai',
       'evolutionary-tycoon',
+      'formai-web',
     ]);
   });
 
   it('getProject resolves a known slug and rejects an unknown one', () => {
-    expect(getProject('pawdoc')?.name).toBe('PawDoc');
+    expect(getProject('formai')?.name).toBe('FormAI');
     expect(getProject('not-a-project')).toBeUndefined();
   });
 });
@@ -68,7 +68,7 @@ describe('content honesty rules', () => {
   });
 
   it('states plainly when a store listing is not resolving', () => {
-    for (const slug of ['pawdoc', 'formai']) {
+    for (const slug of ['formai']) {
       const project = getProject(slug)!;
       expect(
         /not (yet )?(publicly )?listed|had not resolved/i.test(project.statusNote),
@@ -133,7 +133,7 @@ describe('content honesty rules', () => {
     // game or the books.
     expect(getProject('evolutionary-tycoon')!.stack).not.toContain('Flutter');
     expect(getProject('living-library')!.stack).not.toContain('Flutter');
-    expect(getProject('pawdoc')!.stack).toContain('Flutter');
+    expect(getProject('formai')!.stack).toContain('Flutter');
     for (const project of projects) {
       expect(project.stack.length, `${project.slug} declares no stack`).toBeGreaterThan(0);
     }

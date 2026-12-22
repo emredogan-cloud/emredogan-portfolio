@@ -15,11 +15,11 @@ Years Experience · 100% Passion". Two of those cannot be verified and the third
 is not a statistic. Replaced with three that were counted on the day, each
 rendering the method that produced it directly beneath the number:
 
-| Number                   | Method                                                                                                                                                                                    |
-| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1,113** commits        | `git rev-list --count HEAD` summed across the six of these projects under version control — Evolutionary Tycoon 56, FormAI 604, PawDoc 118, Ehliyet Akademi 261, Lumina 18, FormAI Web 56 |
-| **8** projects built     | The eight presented on this site                                                                                                                                                          |
-| **3** live in production | Verified returning HTTP 200: ehliyetegitim.com, evolutionary-tycoon.vercel.app, web-form-ai.vercel.app                                                                                    |
+| Number                   | Method                                                                                                                                                                                                     |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1,113** commits        | `git rev-list --count HEAD` summed across the six of these projects under version control — Evolutionary Tycoon 56, FormAI 604, a since-retired project 118, Ehliyet Akademi 261, Lumina 18, FormAI Web 56 |
+| **8** projects built     | The eight presented on this site                                                                                                                                                                           |
+| **3** live in production | Verified returning HTTP 200: ehliyetegitim.com, evolutionary-tycoon.vercel.app, web-form-ai.vercel.app                                                                                                     |
 
 Years of experience, employers, clients, revenue and downloads are **not**
 claimed, because nothing on disk supports them.

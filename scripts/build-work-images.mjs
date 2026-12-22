@@ -31,11 +31,6 @@ const WEB = ['evolutionary-tycoon', 'formai-web', 'ehliyet-akademi'];
 /** Device captures composed onto a canvas. */
 const DEVICE = [
   {
-    slug: 'pawdoc',
-    source: '/home/emre/Downloads/PawDoc/new-interface/ai_analysis_result_emergency.png',
-    tint: { r: 24, g: 10, b: 12 },
-  },
-  {
     slug: 'formai',
     source:
       '/home/emre/Downloads/FormAI-FitnessKoçu/asosystem/aso_example_screenshots/Screenshot_2026-05-08-20-45-01-993_com.emredogan.formaifit.jpg',

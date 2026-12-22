@@ -23,8 +23,8 @@ import type { About } from './schema';
 export const about: About = {
   intro: [
     'Nineteen. Self-taught, two years in, no computer science degree. The early work happened around 01:30 bakery shifts and high-school exams — that is part of the record, but it is not the interesting part.',
-    'The interesting part is what the code does. Eight projects, six of them under version control, a little over a thousand commits between April and August 2026. Two are live on the public internet, one is an approved production release, and one was deliberately never shipped.',
-    'The through-line is narrow and on purpose: probabilistic systems constrained by deterministic ones. A hardcoded emergency check that runs before the model. A scheduling engine the framework is not allowed to touch. A simulation core that knows nothing about its renderer.',
+    'The interesting part is what the code does. Seven projects, five of them under version control, a little under a thousand commits between April and August 2026. Two are live on the public internet, and one was deliberately never shipped.',
+    'The through-line is narrow and on purpose: probabilistic systems constrained by deterministic ones. A barcode lookup that runs before the vision model. A scheduling engine the framework is not allowed to touch. A simulation core that knows nothing about its renderer.',
   ],
 
   /**
@@ -58,7 +58,7 @@ export const about: About = {
   capabilities: [
     {
       title: 'Product engineering',
-      body: 'End-to-end products rather than front ends: authentication, metered billing, scanning engines, observability, and authorization derived from the token rather than trusted from the client. Four of the eight projects here went from an empty repository to something a stranger could use.',
+      body: 'End-to-end products rather than front ends: authentication, metered billing, scanning engines, observability, and authorization derived from the token rather than trusted from the client. Three of the seven projects here went from an empty repository to something a stranger could use.',
       tech: ['Next.js', 'React', 'TypeScript', 'PostgreSQL', 'Supabase'],
       icon: 'layers',
     },
@@ -70,7 +70,7 @@ export const about: About = {
     },
     {
       title: 'Mobile engineering',
-      body: 'Flutter applications shipped to production release tracks: on-device machine vision, row-level-secured backends, subscription entitlement mirrored server-side, and paths that still work when the network does not.',
+      body: 'Flutter applications taken to a Google Play testing track: on-device machine vision, row-level-secured backends, subscription entitlement mirrored server-side, and paths that still work when the network does not.',
       tech: ['Flutter', 'Dart', 'Riverpod', 'ML Kit'],
       icon: 'smartphone',
     },
@@ -115,15 +115,6 @@ export const about: About = {
       projectSlug: 'formai-web',
     },
     {
-      id: 'pawdoc',
-      period: 'May 2026 — present',
-      title: 'PawDoc',
-      context: 'Safety-critical AI · production release',
-      body: 'A pet-health triage product where a false negative is the primary business risk, so the emergency path is hardcoded, mirrored on-device for offline use, and kept in parity across three languages by a test. Reached an approved production release build in August.',
-      evidence: ['109 commits', 'Release 1.0.0+8'],
-      projectSlug: 'pawdoc',
-    },
-    {
       id: 'ehliyet-akademi',
       period: 'Jul — Aug 2026',
       title: 'Ehliyet Akademi',
@@ -152,9 +143,9 @@ export const about: About = {
    * exists anywhere. Two AWS exams are planned, and they are marked as targets,
    * explicitly not claiming the certificate is in hand.
    *
-   * The `shipped` entries are not a consolation prize. A live domain and an
-   * approved production release are things a stranger can verify in a way that
-   * a PDF certificate is not.
+   * The `shipped` entries are not a consolation prize. A live site and its
+   * public source are things a stranger can verify in a way that a PDF
+   * certificate is not.
    */
   credentials: [
     {
@@ -168,14 +159,14 @@ export const about: About = {
       verifyUrl: 'https://www.ehliyetegitim.com',
     },
     {
-      id: 'shipped-pawdoc',
+      id: 'shipped-formai-web',
       kind: 'shipped',
-      title: 'PawDoc — production release build',
+      title: 'FormAI Web — live product site',
       issuer: 'Self-issued · source publicly auditable',
-      date: 'Aug 2026',
+      date: 'May 2026',
       detail:
-        'A safety-critical mobile product at approved production release 1.0.0+8, with the full source open for inspection.',
-      verifyUrl: 'https://github.com/emredogan-cloud/PawDoc',
+        'The product site for FormAI, taken from first commit to live in five days, with the full source open for inspection.',
+      verifyUrl: 'https://github.com/emredogan-cloud/Web-FormAI',
     },
     {
       id: 'aws-saa',

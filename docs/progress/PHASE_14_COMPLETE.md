@@ -119,7 +119,7 @@ runs against the production domain and skips visibly elsewhere.
 
 | Check                                                                | Result                                                                   |
 | -------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| `/`, `/about`, `/work`, `/work/pawdoc`, `/work/formai`               | 200                                                                      |
+| `/`, `/about`, `/work`, `/work/[slug]`, `/work/formai`               | 200                                                                      |
 | `/sitemap.xml` (11 URLs), `/robots.txt`, `/opengraph-image`, `/icon` | 200                                                                      |
 | `/nope`                                                              | 404, designed page                                                       |
 | `www.emredogan.work/about`                                           | **308 → `https://emredogan.work/about`**                                 |

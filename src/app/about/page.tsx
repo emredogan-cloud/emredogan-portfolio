@@ -106,7 +106,7 @@ export default function AboutPage() {
               eyebrow="Experience"
               lead="What happened,"
               accent="in order"
-              description="Dates are taken from git history rather than from memory, and every entry carries something checkable. Six of the eight projects are under version control; those are the six here."
+              description="Dates are taken from git history rather than from memory, and every entry carries something checkable. Five of the seven projects are under version control; those are the five here."
             />
           </Reveal>
           <div className="mt-12">

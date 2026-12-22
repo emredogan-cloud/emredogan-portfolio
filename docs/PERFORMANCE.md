@@ -51,7 +51,7 @@ one (§7 note, Phase 1), and that row passes with 5 KB to spare.
 ### Lighthouse — applied throttling, not simulated
 
 `pnpm lhci` (desktop preset) and `pnpm lhci:mobile`, three runs per URL across
-`/`, `/about`, `/work` and `/work/pawdoc`, median reported.
+`/`, `/about`, `/work` and `/work/[slug]`, median reported.
 
 The mobile config sets **`throttlingMethod: "devtools"`**. This matters and is
 not a loosening: Lighthouse's default `simulate` models the page from its
@@ -66,7 +66,7 @@ recorded here so the gap is visible rather than quietly resolved.
 | `/`            | 603 ms      | 1615 ms    | 88 ms      | 0.001 |
 | `/about`       | 594 ms      | 1613 ms    | 74 ms      | 0.006 |
 | `/work`        | 618 ms      | 1600 ms    | 66 ms      | 0.019 |
-| `/work/pawdoc` | 556 ms      | 1599 ms    | 71 ms      | 0.009 |
+| `/work/[slug]` | 556 ms      | 1599 ms    | 71 ms      | 0.009 |
 
 Scores: **100/100/100/100** desktop, **99/100/100/100** mobile, every page.
 
@@ -85,7 +85,6 @@ sizes the layout actually requests:
 
 | Project             | w=640   | w=1080  |
 | ------------------- | ------- | ------- |
-| PawDoc              | 5.4 KB  | 12.5 KB |
 | Ehliyet Akademi     | 10.4 KB | 20.1 KB |
 | FormAI              | 7.5 KB  | 15.0 KB |
 | FormAI Web          | 12.9 KB | 24.8 KB |

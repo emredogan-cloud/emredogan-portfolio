@@ -47,23 +47,24 @@ export const proof: ProofSection = {
       verifyLabel: 'Open the live platform',
     },
     {
-      id: 'release',
-      value: '1.0.0+8',
-      label: 'approved production release',
+      id: 'self-audit',
+      value: '6.2 / 10',
+      label: 'my own audit of version one',
       detail:
-        'PawDoc reached an approved production release build. The full source is public, including the hardcoded emergency path that runs before the model and the test that keeps it in parity across three languages.',
-      method: 'Release build number from the repository, whose source is open for inspection.',
-      verifyUrl: 'https://github.com/emredogan-cloud/PawDoc',
-      verifyLabel: 'Read the source',
+        'FormAI Web was scored against explicit criteria before it was rewritten. The low score stayed in the repository, next to the findings the rewrite came from.',
+      method: 'The written audit is a file in the public repository.',
+      verifyUrl:
+        'https://github.com/emredogan-cloud/Web-FormAI/blob/main/reports/WEBSITE_DEEP_REVIEW.md',
+      verifyLabel: 'Read the audit',
     },
     {
       id: 'commits',
-      value: '1,068',
+      value: '959',
       label: 'commits, default branches',
       detail:
-        'Across the six projects on this site that are under version control, between April and August 2026. Counted on the default branch, so the figure does not move when a feature branch does.',
+        'Across the five projects on this site that are under version control, between April and August 2026. Counted on the default branch, so the figure does not move when a feature branch does.',
       method:
-        'git rev-list --count on each default branch. Five of the six repositories are public.',
+        'git rev-list --count on each default branch. Four of the five repositories are public.',
       verifyUrl: 'https://github.com/emredogan-cloud?tab=repositories',
       verifyLabel: 'Count them yourself',
     },

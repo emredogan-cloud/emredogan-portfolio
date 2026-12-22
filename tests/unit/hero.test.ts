@@ -26,8 +26,8 @@ describe('statistics that can be checked against the content', () => {
    * are asserted rather than trusted.
    *
    * This exists because the third one — the commit count — drifted. It was
-   * published as 1,113 from `git rev-list --count HEAD`, but three of the six
-   * source repositories had a feature branch checked out, so the figure
+   * published from `git rev-list --count HEAD`, but some of the source
+   * repositories had a feature branch checked out, so the figure
    * included unmerged work and moved when a branch advanced. It is now counted
    * on the default branch, which anyone cloning the repositories reproduces.
    * Numbers that *can* be tied to something in this repository should be.

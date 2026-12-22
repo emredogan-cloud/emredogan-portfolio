@@ -95,7 +95,7 @@ test.describe('400 % zoom (WCAG 1.4.10 reflow)', () => {
     await page.setViewportSize({ width: 320, height: 256 });
   });
 
-  for (const path of ['/', '/about', '/work', '/work/pawdoc'] as const) {
+  for (const path of ['/', '/about', '/work', '/work/ehliyet-akademi'] as const) {
     test(`${path} reflows without horizontal scrolling`, async ({ page }) => {
       await page.goto(path);
       const overflow = await page.evaluate(() => {

@@ -18,7 +18,7 @@ so instead of claiming coverage.
 | `/`                                   | 1440, 390 | 0 violations |
 | `/about`                              | 1440, 390 | 0 violations |
 | `/work`                               | 1440      | 0 violations |
-| `/work/pawdoc`                        | 1440      | 0 violations |
+| `/work/[slug]`                        | 1440      | 0 violations |
 | 404                                   | 1440      | 0 violations |
 | `/dev/tokens`                         | 1440      | 0 violations |
 | Contact form — **field errors**       | 1440      | 0 violations |
@@ -32,7 +32,7 @@ Each scan runs against a _settled_ page — scrolled through so every reveal has
 fired — because scanning content at `opacity: 0` reports contrast failures
 nobody experiences and drowns the real ones.
 
-**`/work` and `/work/pawdoc` were not scanned until Phase 11**, and Lighthouse
+**`/work` and `/work/[slug]` were not scanned until Phase 11**, and Lighthouse
 found a heading-order violation on `/work` that axe would have caught the day it
 was written. Coverage gaps are the failure mode, not the rules.
 
