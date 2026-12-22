@@ -14,7 +14,7 @@ import { site } from '@/content/site';
 import { staggerDelay } from '@/lib/motion/tokens';
 import { absoluteUrl, buildMetadata } from '@/lib/utils/seo';
 
-/** Every case study is prerendered; there are eight and they never change at runtime. */
+/** Every case study is prerendered; there are seven and they never change at runtime. */
 export function generateStaticParams() {
   return projectSlugs.map((slug) => ({ slug }));
 }

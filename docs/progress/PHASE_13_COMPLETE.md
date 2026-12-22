@@ -75,7 +75,7 @@ Measured against the deployed site rather than localhost:
 
 | Check                                  | Result                                                                                                                         |
 | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| `/`, `/about`, `/work`, `/work/pawdoc` | 200                                                                                                                            |
+| `/`, `/about`, `/work`, `/work/[slug]` | 200                                                                                                                            |
 | TTFB, warm connection                  | **182–210 ms**, of which ~120 ms is DNS + TCP + TLS and **~65 ms is server time**                                              |
 | Edge cache                             | `x-vercel-cache: HIT`, served from `fra1`                                                                                      |
 | HSTS                                   | `max-age=63072000; includeSubDomains; preload`                                                                                 |

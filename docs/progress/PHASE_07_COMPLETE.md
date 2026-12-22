@@ -21,7 +21,6 @@ has 26,000 lines across 143 files and 110 test files.
 
 | Project             | Status            | Evidence                                                    |
 | ------------------- | ----------------- | ----------------------------------------------------------- |
-| PawDoc              | Released          | Play production build 1.0.0+8; 118 commits                  |
 | Ehliyet Akademi     | **Live**          | ehliyetegitim.com returns 200; 261 commits, live in 28 days |
 | FormAI              | Release candidate | Build 1.0.0+40, closed testing; ~61k lines of Dart          |
 | Evolutionary Tycoon | In development    | Live build; 4 of 25 phases, deliberately paused             |
@@ -34,9 +33,9 @@ has 26,000 lines across 143 files and 110 test files.
 
 1. **A private repository is described, never linked.** Lumina's repository is
    private, so it has no links at all rather than a link to a 404.
-2. **An unresolved store listing says so.** PawDoc and FormAI both have builds
-   approved or in testing and no public listing; both status notes say that
-   plainly instead of implying availability.
+2. **An unresolved store listing says so.** FormAI has a build in testing and no
+   public listing; its status note says that plainly instead of implying
+   availability.
 3. **`live` requires a linked live URL.** A test fails if any project claims the
    status without one.
 4. **Covers are real captures or nothing.** Three are screenshots of the live

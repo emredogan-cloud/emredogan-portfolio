@@ -79,7 +79,7 @@ a soft one.
 
 ## Measured
 
-Lighthouse SEO: **100** on `/`, `/about`, `/work` and `/work/pawdoc`, on both
+Lighthouse SEO: **100** on `/`, `/about`, `/work` and `/work/[slug]`, on both
 desktop and mobile. See `docs/PERFORMANCE.md`.
 
 ## Open items

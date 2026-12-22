@@ -1,14 +1,14 @@
 import { expect, test } from '@playwright/test';
 
-const FEATURED = ['pawdoc', 'ehliyet-akademi', 'formai', 'evolutionary-tycoon'];
-const ALL = [...FEATURED, 'formai-web', 'lumina', 'nova', 'living-library'];
+const FEATURED = ['ehliyet-akademi', 'formai', 'evolutionary-tycoon', 'formai-web'];
+const ALL = [...FEATURED, 'lumina', 'nova', 'living-library'];
 
 test.describe('work section on the home page', () => {
   test('shows the four featured projects and links onward', async ({ page }) => {
     await page.goto('/#work');
     const cards = page.locator('#work li article');
     await expect(cards).toHaveCount(4);
-    await expect(page.getByRole('link', { name: /all 8 projects/i })).toBeVisible();
+    await expect(page.getByRole('link', { name: /all 7 projects/i })).toBeVisible();
   });
 
   test('each card is one link, not three overlapping ones', async ({ page }) => {
@@ -83,7 +83,7 @@ test.describe('work index', () => {
     const parsed = JSON.parse(raw ?? '{}');
     expect(parsed['@type']).toBe('ItemList');
     expect(parsed.itemListElement).toHaveLength(ALL.length);
-    expect(parsed.itemListElement[0].name).toBe('PawDoc');
+    expect(parsed.itemListElement[0].name).toBe('Ehliyet Akademi');
   });
 
   test('marks Work as the current nav item, not Home', async ({ page }) => {
@@ -115,7 +115,7 @@ test.describe('case studies', () => {
   }
 
   test('publishes CreativeWork and BreadcrumbList structured data', async ({ page }) => {
-    await page.goto('/work/pawdoc');
+    await page.goto('/work/ehliyet-akademi');
     const raw = await page.locator('script#ld-project').textContent();
     const parsed = JSON.parse(raw ?? '{}');
     const types = parsed['@graph'].map((node: { '@type': string }) => node['@type']);
@@ -125,7 +125,7 @@ test.describe('case studies', () => {
 
   test('marks Work as the current nav item on a case study', async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
-    await page.goto('/work/pawdoc');
+    await page.goto('/work/ehliyet-akademi');
     const nav = page.getByRole('navigation', { name: 'Primary' });
     await expect(nav.getByRole('link', { name: 'Work' })).toHaveAttribute('aria-current', 'true');
   });
@@ -157,7 +157,7 @@ test.describe('case studies', () => {
     const next = page.getByRole('navigation', { name: 'More work' }).getByRole('link');
     await expect(next).toHaveCount(1);
     // The last project wraps back to the first.
-    await expect(next).toHaveAttribute('href', '/work/pawdoc');
+    await expect(next).toHaveAttribute('href', '/work/ehliyet-akademi');
   });
 
   test('an unknown slug is a real 404, not an empty page', async ({ page }) => {

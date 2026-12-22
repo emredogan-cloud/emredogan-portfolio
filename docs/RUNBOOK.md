@@ -131,7 +131,7 @@ disappearing, which it did.
 ## Checking production
 
 ```bash
-for p in / /about /work /work/pawdoc; do
+for p in / /about /work /work/ehliyet-akademi; do
   curl -s -o /dev/null -w "$p %{http_code} ttfb=%{time_starttransfer}\n" https://emredogan.work$p
 done
 curl -sI https://emredogan.work/ | grep -iE 'content-security|strict-transport|x-frame|x-vercel-cache'

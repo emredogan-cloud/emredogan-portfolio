@@ -17,7 +17,7 @@ const EXPECTED: Record<string, RegExp> = {
 };
 
 test.describe('security headers', () => {
-  for (const path of ['/', '/about', '/work', '/work/pawdoc'] as const) {
+  for (const path of ['/', '/about', '/work', '/work/ehliyet-akademi'] as const) {
     test(`${path} carries every header`, async ({ page }) => {
       const response = await page.goto(path);
       expect(response?.status()).toBe(200);
@@ -92,7 +92,7 @@ test.describe('security headers', () => {
       if (/Refused to/i.test(message.text())) refusals.push(message.text().slice(0, 160));
     });
 
-    for (const path of ['/', '/about', '/work', '/work/pawdoc']) {
+    for (const path of ['/', '/about', '/work', '/work/ehliyet-akademi']) {
       await page.goto(path);
       await page.evaluate(async () => {
         const step = window.innerHeight * 0.8;

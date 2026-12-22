@@ -19,7 +19,7 @@ test.describe('accessibility', () => {
    * found a heading-order violation on `/work` that axe would have caught the
    * day it was written. Every prerendered route is scanned now.
    */
-  for (const path of ['/work', '/work/pawdoc', '/about']) {
+  for (const path of ['/work', '/work/ehliyet-akademi', '/about']) {
     test(`${path} has zero violations`, async ({ page }) => {
       await page.goto(path);
       const results = await scan(page);

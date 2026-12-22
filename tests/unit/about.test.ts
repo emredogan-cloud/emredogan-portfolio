@@ -40,12 +40,12 @@ describe('claims are backed by something checkable', () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it('the six timeline entries correspond to the six repositories under version control', () => {
-    // The intro says "six of them under version control" and the timeline is
-    // that list. If a seventh entry is added without the intro changing, the
+  it('the five timeline entries correspond to the five repositories under version control', () => {
+    // The intro says "five of them under version control" and the timeline is
+    // that list. If a sixth entry is added without the intro changing, the
     // page starts contradicting itself.
-    expect(about.timeline).toHaveLength(6);
-    expect(about.intro.join(' ')).toMatch(/six of them under version control/i);
+    expect(about.timeline).toHaveLength(5);
+    expect(about.intro.join(' ')).toMatch(/five of them under version control/i);
   });
 });
 

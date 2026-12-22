@@ -11,7 +11,7 @@ describe('navItemForPath', () => {
     // The bug this fixes: the spy had nothing to observe on these routes and
     // fell back to its first id, marking "Home" current on a case study.
     expect(navItemForPath('/work')).toBe('work');
-    expect(navItemForPath('/work/pawdoc')).toBe('work');
+    expect(navItemForPath('/work/ehliyet-akademi')).toBe('work');
     expect(navItemForPath('/work/evolutionary-tycoon')).toBe('work');
   });
 
@@ -27,7 +27,7 @@ describe('navItemForPath', () => {
 
   it('only ever returns an id the navigation actually has', () => {
     const ids = new Set(primaryNav.map((item) => item.id));
-    for (const path of ['/', '/work', '/work/pawdoc', '/about', '/nope']) {
+    for (const path of ['/', '/work', '/work/ehliyet-akademi', '/about', '/nope']) {
       const id = navItemForPath(path);
       if (id !== null) expect(ids).toContain(id);
     }
